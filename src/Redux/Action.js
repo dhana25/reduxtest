@@ -1,5 +1,5 @@
 import axios from "axios"
-import { FAIL_REQUEST, GET_USER_LIST, MAKE_REQUEST } from "./Actiontype"
+import { DELETE_USER, FAIL_REQUEST, GET_USER_LIST, MAKE_REQUEST } from "./Actiontype"
 
 export const makeRequest = () => {
     return {
@@ -21,6 +21,12 @@ export const getUser = (ownerdata) => {
     }
 }
 
+export const deleteUser = () => {
+    return {
+        type:DELETE_USER
+    }
+}
+
 export const fetchOwnerdata = () => {
     return (dispatch) => {
          dispatch(makeRequest())
@@ -30,5 +36,17 @@ export const fetchOwnerdata = () => {
          }).catch((err) => {
             dispatch(failRequest(err.message))
          })
+    }
+}
+
+
+export const removeUserdata = (id) => {
+    return (dispatch) => {
+        dispatch(makeRequest())
+        axios.delete('http://localhost:8000/owner/'+id).then((rep) => {
+                dispatch(deleteUser())
+        }).catch((err) => {
+            failRequest(err.message)
+        })
     }
 }

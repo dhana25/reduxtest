@@ -1,4 +1,4 @@
-import { FAIL_REQUEST, GET_USER_LIST, MAKE_REQUEST } from "./Actiontype"
+import { DELETE_USER, FAIL_REQUEST, GET_USER_LIST, MAKE_REQUEST } from "./Actiontype"
 
 const InitObj =  {
     loading:true,
@@ -24,6 +24,11 @@ export const Ownerreducer = (state=InitObj,action) => {
              loading:false,
              ownerdata:action.payload,
              ownerObj:{}
+        }
+
+        case DELETE_USER : return {
+            ...state,
+            loading:false,
         }
 
         default : return state

@@ -1,9 +1,16 @@
 import { useEffect } from "react"
 import { connect } from "react-redux"
 import { Link } from "react-router-dom"
-import { fetchOwnerdata } from "../Redux/Action"
+import { fetchOwnerdata, removeUserdata } from "../Redux/Action"
 
 const Ownerlist = (prop) => {
+
+    const handledelete = (id) => {
+        if(window.confirm('Do you want to delete?')){
+            prop.deleteowner(id)
+            prop.loadowner()
+        }
+    }
 
     useEffect(() => {
         prop.loadowner()
@@ -42,7 +49,7 @@ const Ownerlist = (prop) => {
                                                 <td>{item.email}</td>
                                                 <td>{item.role}</td>
                                                 <td>{item.phone}</td>
-                                                <td><Link className="btn btn-primary">Edit</Link> | <Link className="btn btn-danger">Delete</Link></td>
+                                                <td><Link className="btn btn-primary">Edit</Link> | <Link className="btn btn-danger" onClick={() => handledelete(item.id)}>Delete</Link></td>
                                             </tr>
                                         )}
                                 </tbody>
@@ -64,7 +71,8 @@ const mapstatetoprop = (state) => {
 
 const mapdispatchtoprop = (dispatch) => {
     return {
-        loadowner: () => dispatch(fetchOwnerdata())
+        loadowner: () => dispatch(fetchOwnerdata()),
+        deleteowner : (id) => dispatch(removeUserdata(id))
     }
 }
 

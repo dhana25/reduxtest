@@ -13,6 +13,13 @@
         "email":"meena@gmail.com",
         "role":"admin",
         "phone":"7010771771"
+    },
+    {
+        "id":3,
+        "name":"test",
+        "email":"tette@gmail.com",
+        "role":"staff",
+        "phone":"70107777655"
     }
 ]
 }
