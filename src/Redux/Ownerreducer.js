@@ -1,0 +1,31 @@
+import { FAIL_REQUEST, GET_USER_LIST, MAKE_REQUEST } from "./Actiontype"
+
+const InitObj =  {
+    loading:true,
+    ownerdata:[],
+    ownerObj:{},
+    error:''
+}
+
+export const Ownerreducer = (state=InitObj,action) => {
+    switch(action.type){
+        case MAKE_REQUEST:return {
+            ...state,
+             loading:true
+        }
+
+        case FAIL_REQUEST:return {
+             ...state,
+             loading:false,
+             error:action.payload
+        }
+
+        case GET_USER_LIST:return {
+             loading:false,
+             ownerdata:action.payload,
+             ownerObj:{}
+        }
+
+        default : return state
+    }
+}

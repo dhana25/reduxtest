@@ -1,9 +1,18 @@
 {
-    "owner":[{
-        "ID":1,
-        "NAME":"Devi",
-        "Email":"devi@gmail.com",
+    "owner":[
+        {
+        "id":1,
+        "name":"Devi",
+        "email":"devi@gmail.com",
         "role":"admin",
         "phone":"7010772778"
-    }]
+    },
+     {
+        "id":2,
+        "name":"Meena",
+        "email":"meena@gmail.com",
+        "role":"admin",
+        "phone":"7010771771"
+    }
+]
 }
