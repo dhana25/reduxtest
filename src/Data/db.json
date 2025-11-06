@@ -1,25 +1,39 @@
 {
-    "owner":[
-        {
-        "id":1,
-        "name":"Devi",
-        "email":"devi@gmail.com",
-        "role":"admin",
-        "phone":"7010772778"
-    },
-     {
-        "id":2,
-        "name":"Meena",
-        "email":"meena@gmail.com",
-        "role":"admin",
-        "phone":"7010771771"
+  "owner": [
+    {
+      "id": 1,
+      "name": "Devi",
+      "email": "devi@gmail.com",
+      "role": "admin",
+      "phone": "7010772778"
     },
     {
-        "id":3,
-        "name":"test",
-        "email":"tette@gmail.com",
-        "role":"staff",
-        "phone":"70107777655"
+      "id": 2,
+      "name": "Meena",
+      "email": "meena@gmail.com",
+      "role": "admin",
+      "phone": "7010771771"
+    },
+    {
+      "id": 3,
+      "name": "test",
+      "email": "tette@gmail.com",
+      "role": "staff",
+      "phone": "70107777655"
+    },
+    {
+      "name": "mitchel",
+      "email": "mitech@gmail.com",
+      "phone": "9600455735",
+      "role": "Staff",
+      "id": 4
+    },
+    {
+      "name": "David",
+      "email": "warner@gmail.com",
+      "phone": "97666555463",
+      "role": "Staff",
+      "id": 5
     }
-]
+  ]
 }

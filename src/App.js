@@ -4,6 +4,8 @@ import { BrowserRouter,Route, Routes } from 'react-router-dom';
 import Ownerlist from './Component/Ownerlist';
 import { Provider } from 'react-redux';
 import store from './Redux/store';
+import Addowner from './Component/Addowner';
+import { ToastContainer } from 'react-toastify';
 
 function App() {
   return (
@@ -12,8 +14,10 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Ownerlist/>}></Route>
+           <Route path="/addowner" element={<Addowner/>}></Route>
         </Routes>
       </BrowserRouter>
+      <ToastContainer></ToastContainer>
       </Provider>
     </div>
   );

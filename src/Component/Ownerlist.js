@@ -25,7 +25,7 @@ const Ownerlist = (prop) => {
                         </div>
                         <div className="card-body">
                             <div className="text-end mb-3">
-                                <Link to="/add" className="btn btn-info">
+                                <Link to="/addowner" className="btn btn-info">
                                     Add Owner (+)
                                 </Link>
                             </div>
