@@ -49,7 +49,7 @@ const Ownerlist = (prop) => {
                                                 <td>{item.email}</td>
                                                 <td>{item.role}</td>
                                                 <td>{item.phone}</td>
-                                                <td><Link className="btn btn-primary">Edit</Link> | <Link className="btn btn-danger" onClick={() => handledelete(item.id)}>Delete</Link></td>
+                                                <td><Link to={'/editowner/'+item.id} className="btn btn-primary">Edit</Link> | <Link className="btn btn-danger" onClick={() => handledelete(item.id)}>Delete</Link></td>
                                             </tr>
                                         )}
                                 </tbody>

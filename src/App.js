@@ -6,6 +6,7 @@ import { Provider } from 'react-redux';
 import store from './Redux/store';
 import Addowner from './Component/Addowner';
 import { ToastContainer } from 'react-toastify';
+import Editowner from './Component/Editowner';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Ownerlist/>}></Route>
            <Route path="/addowner" element={<Addowner/>}></Route>
+            <Route path="/editowner/:id" element={<Editowner/>}></Route>
         </Routes>
       </BrowserRouter>
       <ToastContainer></ToastContainer>

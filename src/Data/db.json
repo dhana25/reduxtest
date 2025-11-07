@@ -29,11 +29,11 @@
       "id": 4
     },
     {
+      "id": 5,
       "name": "David",
       "email": "warner@gmail.com",
-      "phone": "97666555463",
-      "role": "Staff",
-      "id": 5
+      "phone": "97666555468",
+      "role": "admin"
     }
   ]
 }
